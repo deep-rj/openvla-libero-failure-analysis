@@ -232,6 +232,7 @@ logs/
 *.mp4
 *.png
 !docs/results/**/*.png
+!docs/media/social-preview.png
 *.npz
 
 # Claude Code per-machine settings
